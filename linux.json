@@ -1,0 +1,10 @@
+{
+ "nom": "lynx-smart-pos_0.103.96_amd64.deb",
+ "version": "0.103.96",
+ "sha256": "f6dfb174d420ed054671bf8c96a9d6c03328433c7760980b9e5e41830f7d46b5",
+ "morceaux": [
+  "linux_096_00",
+  "linux_096_01",
+  "linux_096_02"
+ ]
+}
