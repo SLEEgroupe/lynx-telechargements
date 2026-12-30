@@ -1,0 +1,2 @@
+Lecture de plaques de Lynx Smart POS.
+Modèles PP-OCRv3 (PaddlePaddle / PaddleOCR, RapidOCR), licence Apache 2.0.
